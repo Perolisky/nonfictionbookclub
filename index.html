@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nonfictionbookclub | Official Author Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Embedded styling specifically for the premium horizontal layout */
+        .horizontal-section {
+            padding: 80px 10%;
+            background-color: #fdfcf9;
+        }
+
+        .horizontal-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 0;
+            border-bottom: 1px solid #e5dfd3; /* Elegant horizontal line divider */
+            gap: 50px;
+        }
+
+        /* Removes the bottom line from the very last row */
+        .horizontal-row:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .row-text {
+            flex: 1.2;
+        }
+
+        .row-text .section-tag {
+            color: #d4af37;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .row-text h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #1a1a1a;
+            margin: 0 0 15px 0;
+            line-height: 1.2;
+        }
+
+        .row-text p {
+            color: #555;
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .row-action {
+            flex: 0.8;
+            text-align: right;
+        }
+
+        /* Elegant Minimalist Button for Rows */
+        .row-btn {
+            display: inline-block;
+            padding: 15px 35px;
+            border: 2px solid #1a1a1a;
+            color: #1a1a1a;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+
+        .row-btn:hover {
+            background: #1a1a1a;
+            color: #fff;
+            transform: translateX(5px);
+        }
+
+        /* Responsive design for tablets/phones */
+        @media (max-width: 768px) {
+            .horizontal-row {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 20px;
+                padding: 40px 0;
+            }
+            .row-action {
+                text-align: left;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. LIVE ANNOUNCEMENT MARQUEE -->
+    <div class="marquee-container">
+        <div class="marquee-content">
+            <span>📅 UPCOMING SHORTLIST: May 26, 2026</span>
+            <span>•</span>
+            <span>📚 FEATURING: Ben Muse, Elaine Chissick, & Ben Van Dongen</span>
+            <span>•</span>
+            <span>🌟 NEXT LIVE SESSION: June 15th, 2026 with Sarah Jenkins</span>
+            <span>•</span>
+            <span>📅 UPCOMING SHORTLIST: May 26, 2026</span>
+            <span>•</span>
+            <span>📚 FEATURING: Ben Muse, Elaine Chissick, & Ben Van Dongen</span>
+        </div>
+    </div>
+
+    <!-- 2. NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="logo">NONFICTION<span class="sub-logo">BOOKCLUB</span></div>
+        <ul class="nav-links">
+            <li><a href="featured.html" target="_blank">Featured Selections</a></li>
+            <li><a href="spotlight.html" target="_blank">Author Spotlight</a></li>
+            <li><a href="upcoming.html" target="_blank">Upcoming Events</a></li>
+            <li><a href="contact.html" target="_blank" class="nav-btn">Contact Bryan</a></li>
+        </ul>
+    </nav>
+
+    <!-- 3. HERO AREA -->
+    <header class="hero">
+        <div class="hero-content">
+            <span class="badge">ESTABLISHED 2024</span>
+            <h1>Where Masterpieces <br>Meet Minds.</h1>
+            <p>Welcome to <strong>Nonfictionbookclub</strong>. Hosted by Bryan Carey, we provide a legitimate, high-engagement platform for non-fiction authors to connect deeply with a sophisticated global audience.</p>
+            <div class="hero-btns">
+                <a href="contact.html" target="_blank" class="btn-primary">Feature Your Book</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 4. NEW: HORIZONTAL LINE ARRANGEMENT SECTION -->
+    <main class="horizontal-section">
+
+        <!-- Row 1: Featured Books Preview -->
+        <div class="horizontal-row">
+            <div class="row-text">
+                <span class="section-tag">01 / Curated Library</span>
+                <h2>Featured Selections</h2>
+                <p>Explore our meticulous archive of previously curated masterpieces. We dive deep into high-impact non-fiction books spanning science, history, philosophy, and tech innovation.</p>
+            </div>
+            <div class="row-action">
+                <a href="featured.html" target="_blank" class="row-btn">Explore Archive &rarr;</a>
+            </div>
+        </div>
+
+        <!-- Row 2: Author Spotlight Preview -->
+        <div class="horizontal-row">
+            <div class="row-text">
+                <span class="section-tag">02 / Creator Impact</span>
+                <h2>Author Spotlight</h2>
+                <p>Read detailed profiles and unfiltered reviews from real authors who have partnered with us. See how our community treats original research with high intellectual respect.</p>
+            </div>
+            <div class="row-action">
+                <a href="spotlight.html" target="_blank" class="row-btn">Read Spotlights &rarr;</a>
+            </div>
+        </div>
+
+        <!-- Row 3: Upcoming Preview -->
+        <div class="horizontal-row">
+            <div class="row-text">
+                <span class="section-tag">03 / Active Roadmap</span>
+                <h2>Upcoming Schedule</h2>
+                <p>View our dynamic, live timeline. Track our active shortlists—including our upcoming selection phase—and check scheduled live author Q&A panels.</p>
+            </div>
+            <div class="row-action">
+                <a href="upcoming.html" target="_blank" class="row-btn">View Roadmap &rarr;</a>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- 5. FOOTER -->
+    <footer>
+        <p>&copy; 2026 Nonfictionbookclub. Curated by Bryan Carey. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

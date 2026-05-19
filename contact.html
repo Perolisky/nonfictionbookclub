@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Bryan | Nonfictionbookclub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body, html { margin: 0; padding: 0; height: 100%; font-family: 'Inter', sans-serif; }
+
+        /* Elegant Split Background */
+        .contact-page {
+            display: flex;
+            min-height: 100vh;
+            background: #fdfcf9; /* Subtle paper white */
+        }
+
+        /* Left Side: Brand & Visuals */
+        .contact-visual {
+            flex: 1;
+            background: linear-gradient(rgba(18, 18, 18, 0.85), rgba(18, 18, 18, 0.85)), 
+                        url('https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=1000&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .contact-visual h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            color: #d4af37;
+            margin-bottom: 20px;
+        }
+
+        .contact-visual p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            max-width: 450px;
+            color: #ccc;
+        }
+
+        .direct-email {
+            margin-top: 40px;
+            padding: 20px;
+            border-left: 2px solid #d4af37;
+            background: rgba(255,255,255,0.05);
+        }
+
+        .direct-email span {
+            display: block;
+            text-transform: uppercase;
+            font-size: 0.7rem;
+            letter-spacing: 2px;
+            color: #d4af37;
+            margin-bottom: 5px;
+        }
+
+        .direct-email a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+
+        /* Right Side: Professional Form */
+        .contact-form-container {
+            flex: 1;
+            padding: 80px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background-color: #fff;
+        }
+
+        .contact-form-container h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #1a1a1a;
+        }
+
+        .input-group { margin-bottom: 20px; }
+
+        label { display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: 8px; color: #666; }
+
+        input, textarea {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+            font-family: 'Inter', sans-serif;
+            background: #f9f9f9;
+            box-sizing: border-box;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #d4af37;
+            background: #fff;
+        }
+
+        .submit-btn {
+            background: #1a1a1a;
+            color: white;
+            padding: 18px 40px;
+            border: none;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            background: #d4af37;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        @media (max-width: 900px) {
+            .contact-page { flex-direction: column; }
+            .contact-visual { padding: 40px; }
+            .contact-form-container { padding: 40px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contact-page">
+        <!-- Brand Side -->
+        <div class="contact-visual">
+            <h2>Let's Talk Books.</h2>
+            <p>Nonfictionbookclub is always looking for transformative voices. Whether you are a debut author or a seasoned expert, we invite you to start a conversation.</p>
+            
+            <div class="direct-email">
+                <span>Direct Inquiry</span>
+                <a href="mailto:bryancareey@gmail.com">bryancareey@gmail.com</a>
+            </div>
+        </div>
+
+        <!-- Form Side -->
+        <div class="contact-form-container">
+            <h3>Author Inquiry Form</h3>
+            <form action="mailto:bryancareey@gmail.com" method="post" enctype="text/plain">
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" name="name" placeholder="Enter your name" required>
+                </div>
+                <div class="input-group">
+                    <label>Professional Email</label>
+                    <input type="email" name="email" placeholder="email@address.com" required>
+                </div>
+                <div class="input-group">
+                    <label>Book Title & Subject</label>
+                    <input type="text" name="subject" placeholder="e.g., 'The Future of AI' - Non-Fiction" required>
+                </div>
+                <div class="input-group">
+                    <label>Your Message</label>
+                    <textarea name="message" rows="6" placeholder="Tell us about your work..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Proposal</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

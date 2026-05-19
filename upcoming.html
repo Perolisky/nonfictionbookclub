@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upcoming Events | Nonfictionbookclub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { background: #fdfcf9; margin: 0; font-family: 'Inter', sans-serif; color: #1a1a1a; }
+        
+        .container { max-width: 900px; margin: 80px auto; padding: 0 20px; }
+        
+        .header-area { text-align: center; margin-bottom: 60px; }
+        .header-area h1 { font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 10px; }
+        .header-area p { color: #d4af37; text-transform: uppercase; letter-spacing: 2px; font-weight: 600; }
+
+        /* Timeline Styling */
+        .timeline { position: relative; margin-top: 40px; }
+        
+        .event-box { 
+            border-left: 3px solid #d4af37; 
+            padding: 30px 40px; 
+            margin-bottom: 30px; 
+            background: white; 
+            position: relative;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+            transition: 0.3s;
+        }
+
+        .event-box:hover { transform: translateX(10px); box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+
+        .event-box::before { 
+            content: ''; 
+            width: 16px; 
+            height: 16px; 
+            background: #d4af37; 
+            position: absolute; 
+            left: -10px; 
+            top: 35px; 
+            border-radius: 50%; 
+            border: 4px solid #fdfcf9;
+        }
+
+        .date { font-weight: 800; color: #d4af37; font-size: 0.9rem; letter-spacing: 1px; }
+        .event-box h3 { font-family: 'Playfair Display', serif; margin: 10px 0; font-size: 1.5rem; }
+        .event-box p { color: #666; line-height: 1.6; margin-bottom: 0; }
+
+        /* Shortlist Highlight Box */
+        .shortlist-container {
+            margin-top: 20px;
+            background: #f9f6f0;
+            padding: 20px;
+            border-radius: 4px;
+        }
+
+        .shortlist-title {
+            font-size: 0.75rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: #888;
+            display: block;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        .shortlist-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px dashed #eee;
+        }
+
+        .shortlist-item:last-child { border-bottom: none; }
+        .book-name { font-weight: 600; color: #1a1a1a; }
+        .author-name { color: #d4af37; font-style: italic; font-size: 0.9rem; }
+
+        .live-badge {
+            background: #e74c3c;
+            color: white;
+            padding: 4px 8px;
+            font-size: 0.6rem;
+            font-weight: 900;
+            border-radius: 3px;
+            vertical-align: middle;
+            margin-left: 10px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header-area">
+            <h1>Roadmap 2026</h1>
+            <p>Selection & Engagement Schedule</p>
+        </div>
+
+        <div class="timeline">
+            
+            <!-- THE MAY 26th SHORTLIST EVENT -->
+            <div class="event-box">
+                <span class="date">MAY 26, 2026</span>
+                <h3>Official May Selection Shortlist <span class="live-badge">Coming Soon</span></h3>
+                <p>Our editorial team, led by Bryan Carey, has narrowed down this month's featured contenders. One of the following masterpieces will be chosen for our June Deep-Dive.</p>
+                
+                <div class="shortlist-container">
+                    <span class="shortlist-title">The Shortlist</span>
+                    
+                    <div class="shortlist-item">
+                        <span class="book-name">Arnco</span>
+                        <span class="author-name">By Ben Muse</span>
+                    </div>
+
+                    <div class="shortlist-item">
+                        <span class="book-name">Ties That Harm</span>
+                        <span class="author-name">By Elaine Chissick</span>
+                    </div>
+
+                    <div class="shortlist-item">
+                        <span class="book-name">No Light Tomorrow</span>
+                        <span class="author-name">By Ben Van Dongen</span>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- JUNE EVENT -->
+            <div class="event-box">
+                <span class="date">JUNE 15, 2026</span>
+                <h3>Author Q&A: Sarah Jenkins</h3>
+                <p>An exclusive live session regarding her latest release "The Future of History." Members will receive meeting links via the private dashboard.</p>
+            </div>
+
+            <!-- JULY EVENT -->
+            <div class="event-box">
+                <span class="date">JULY 02, 2026</span>
+                <h3>Nonfictionbookclub Digital Mixer</h3>
+                <p>A private networking event connecting our previously featured authors with current members for a night of intellectual cross-pollination.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <footer style="text-align: center; padding: 60px 0; color: #bbb; font-size: 0.8rem; background: #1a1a1a;">
+        &copy; 2026 Nonfictionbookclub. The official roadmap for Bryan Carey's literary community.
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Author Spotlight | Nonfictionbookclub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { background: #fff; margin: 0; font-family: 'Inter', sans-serif; }
+
+        /* Elegant Hero Section */
+        .spotlight-hero { 
+            background: #1a1a1a; 
+            color: white; 
+            padding: 120px 10%; 
+            display: flex; 
+            align-items: center; 
+            gap: 60px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .spotlight-hero::after {
+            content: "FEATURED";
+            position: absolute;
+            bottom: -20px;
+            right: 20px;
+            font-size: 10rem;
+            font-weight: 900;
+            color: rgba(255,255,255,0.03);
+            pointer-events: none;
+        }
+
+        .profile-pic { 
+            width: 350px; 
+            height: 350px; 
+            border-radius: 4px; /* Sophisticated square-cut */
+            border-left: 8px solid #d4af37; 
+            object-fit: cover;
+            box-shadow: 20px 20px 0px rgba(212, 175, 55, 0.1);
+        }
+
+        .hero-text h1 { 
+            font-family: 'Playfair Display', serif; 
+            font-size: 4rem; 
+            margin: 10px 0;
+            line-height: 1;
+        }
+
+        .quote-tag {
+            font-style: italic;
+            color: #d4af37;
+            font-size: 1.2rem;
+            border-left: 2px solid #d4af37;
+            padding-left: 15px;
+        }
+
+        /* The Write-up Section */
+        .content-container {
+            max-width: 900px;
+            margin: -50px auto 80px;
+            background: white;
+            padding: 60px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .intro-text {
+            font-size: 1.4rem;
+            line-height: 1.6;
+            color: #1a1a1a;
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 40px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 30px;
+        }
+
+        .question { 
+            color: #d4af37; 
+            font-weight: 700; 
+            text-transform: uppercase; 
+            letter-spacing: 2px;
+            font-size: 0.9rem;
+            margin-top: 40px; 
+            display: block;
+        }
+
+        .answer {
+            font-size: 1.1rem;
+            line-height: 1.9;
+            color: #444;
+            margin-top: 10px;
+        }
+
+        /* Author Review Card */
+        .review-card {
+            margin-top: 60px;
+            background: #fdfcf9;
+            border: 1px solid #d4af37;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .stars { color: #d4af37; font-size: 1.5rem; margin-bottom: 15px; display: block; }
+
+        .review-text {
+            font-size: 1.25rem;
+            font-style: italic;
+            color: #1a1a1a;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .cta-box {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .cta-btn {
+            background: #d4af37;
+            color: white;
+            padding: 20px 40px;
+            text-decoration: none;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
+
+        .cta-btn:hover { background: #1a1a1a; }
+    </style>
+</head>
+<body>
+
+    <section class="spotlight-hero">
+        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&q=80" class="profile-pic">
+        <div class="hero-text">
+            <span style="color: #d4af37; font-weight: 700; letter-spacing: 3px;">AUTHOR IN FOCUS</span>
+            <h1>Dr. Julian Vance</h1>
+            <p class="quote-tag">"Writing the book was the first step. Finding a community that actually understood it was the breakthrough."</p>
+        </div>
+    </section>
+
+    <main class="content-container">
+        <p class="intro-text">
+            This month, we sit down with Dr. Julian Vance, whose groundbreaking work on cognitive innovation has sparked a global dialogue within our club.
+        </p>
+
+        <span class="question">The Experience</span>
+        <p class="answer">
+            At Nonfictionbookclub, we don't just host "readings." We host intellectual summits. Bryan Carey has fostered an environment where authors aren't just guests—they are the catalysts for change.
+        </p>
+
+        <span class="question">How does this platform differ from standard book clubs?</span>
+        <p class="answer">
+            Most clubs look for "likes." Bryan looks for "logic." The depth of the questions posed by the members here challenged my own perspectives on my research. It is a rare, vital space for non-fiction writers.
+        </p>
+
+        <!-- THE AUTHOR REVIEW SECTION -->
+        <div class="review-card">
+            <span class="stars">★★★★★</span>
+            <span class="review-text">"Nonfictionbookclub is the gold standard for author engagement. If you want your work to be truly seen, heard, and discussed by an elite audience, this is the only place to be."</span>
+            <p><strong>— Dr. Julian Vance</strong>, Author of <em>The Architecture of Thought</em></p>
+        </div>
+
+        <div class="cta-box">
+            <p>Are you an author ready to share your masterpiece?</p>
+            <br>
+            <a href="contact.html" class="cta-btn">Apply to be Featured</a>
+        </div>
+    </main>
+
+    <footer style="text-align: center; padding: 40px; color: #999; font-size: 0.8rem;">
+        &copy; 2026 Nonfictionbookclub | Curated by Bryan Carey
+    </footer>
+
+</body>
+</html>
